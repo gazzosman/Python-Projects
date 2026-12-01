@@ -63,6 +63,26 @@ a {
   backdrop-filter: blur(12px);
 }
 
+.contact-bar {
+  border-bottom: 1px solid rgba(24, 50, 74, 0.08);
+  color: var(--ink-soft);
+  background: var(--cream);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.contact-list {
+  display: flex;
+  min-height: 36px;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 24px;
+}
+
+.contact-list a:hover {
+  color: var(--blue);
+}
+
 .nav {
   display: flex;
   min-height: 76px;
@@ -972,6 +992,11 @@ footer {
     width: min(100% - 32px, 1120px);
   }
 
+  .contact-list {
+    justify-content: center;
+    gap: 12px;
+  }
+
   .nav {
     min-height: 68px;
   }
@@ -991,7 +1016,7 @@ footer {
 
   .nav-links {
     position: absolute;
-    top: 68px;
+    top: 104px;
     right: 16px;
     left: 16px;
     display: none;
