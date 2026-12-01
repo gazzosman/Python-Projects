@@ -6,6 +6,7 @@ A responsive, print-friendly resume website with a separate personal interests p
 
 - `index.html` — resume, experience, education, certifications, and core competencies
 - `interests.html` — hiking, gardening, photography, painting, and sketching
+- `contact.html` — phone and email contact information
 
 ## Preview locally
 

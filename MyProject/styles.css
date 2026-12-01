@@ -390,6 +390,7 @@ a {
 }
 
 .section-summary h2,
+.section-heading h1,
 .section-heading h2,
 .education-card h3,
 .interest-copy h2,
@@ -425,6 +426,11 @@ a {
 }
 
 .section-heading h2 {
+  font-size: 38px;
+  line-height: 1.12;
+}
+
+.section-heading h1 {
   font-size: 38px;
   line-height: 1.12;
 }
