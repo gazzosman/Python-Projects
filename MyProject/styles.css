@@ -962,6 +962,56 @@ footer {
   width: 96px;
 }
 
+.art-fishing {
+  background: linear-gradient(160deg, #bcd4d8 0%, #e8eddf 68%, #7fa2a6 69%);
+}
+
+.fishing-sun {
+  position: absolute;
+  top: 54px;
+  right: 18%;
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background: rgba(201, 163, 106, 0.72);
+}
+
+.fishing-bank {
+  position: absolute;
+  bottom: 0;
+  left: -8%;
+  width: 58%;
+  height: 42%;
+  border-radius: 0 100% 0 0;
+  background: #66806b;
+  clip-path: polygon(0 38%, 100% 100%, 0 100%);
+}
+
+.fishing-boat {
+  position: absolute;
+  z-index: 2;
+  bottom: 82px;
+  left: 48%;
+  width: 150px;
+  height: 38px;
+  border-radius: 8px 8px 70px 70px;
+  background: #263a45;
+  transform: translateX(-50%);
+  box-shadow: 0 10px 18px rgba(24, 50, 74, 0.16);
+}
+
+.fishing-line {
+  position: absolute;
+  z-index: 3;
+  top: 118px;
+  left: calc(50% + 48px);
+  width: 2px;
+  height: 92px;
+  background: #405660;
+  transform: rotate(18deg);
+  transform-origin: top;
+}
+
 .interests-cta {
   padding: 82px 0;
   text-align: center;
