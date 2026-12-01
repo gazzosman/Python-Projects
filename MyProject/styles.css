@@ -83,6 +83,24 @@ a {
   color: var(--blue);
 }
 
+.contact-details {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  font-style: normal;
+  font-weight: 700;
+}
+
+.contact-details a {
+  color: var(--navy);
+}
+
+.contact-details a:hover {
+  color: var(--blue);
+  text-decoration: underline;
+}
+
 .nav {
   display: flex;
   min-height: 76px;
