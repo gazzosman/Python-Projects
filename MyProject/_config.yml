@@ -21,33 +21,6 @@ timezone: America/Chicago
 # jekyll-seo-tag settings › https://github.com/jekyll/jekyll-seo-tag/blob/master/docs/usage.md
 # ↓ --------------------------
 
-title: The Beige Keyboard                          # the main title
-
-tagline: This is the blog of a very bored teenager who just wants to write code (and witty blog posts).   # it will display as the sub-title
-
-description: The Official Blog of Kizuo
-
-# fill in the protocol & hostname for your site, e.g., 'https://username.github.io'
-url: 'https://kizuo.github.io'
-
-github:
-  username: Kizuo             # change to your github username
-
-twitter:
-  username:             # change to your twitter username
-
-social:
-  # Change to your full name.
-  # It will be displayed as the default author of the posts and the copyright owner in the Footer
-  name: Zach Rhodes
-  email: contactkizuo@gmail.com             # change to your email address
-  links:
-    # The first element serves as the copyright owner's link
-    #- https://twitter.com/Kizuo      # change to your twitter homepage
-    - https://github.com/username/Kizuo       # change to your github homepage
-    # Uncomment below to add more social links
-    # - https://www.facebook.com/username
-    # - https://www.linkedin.com/in/username
 
 google_site_verification:               # fill in to your verification string
 
@@ -94,7 +67,7 @@ comments:
     shortname:    # fill with the Disqus shortname. › https://help.disqus.com/en/articles/1717111-what-s-a-shortname
   # utterances settings › https://utteranc.es/
   utterances:
-    repo: Kizuo/kizuo.github.io        # <gh-username>/<repo>
+    repo: MyProject/gazzosman.github.io        # <gh-username>/<repo>
     issue_term: pathname
   # Giscus options › https://giscus.app
   giscus:
