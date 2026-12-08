@@ -717,6 +717,11 @@ footer {
   box-shadow: 0 12px 40px rgba(24, 50, 74, 0.06);
 }
 
+.garden-card {
+  display: flex;
+  flex-direction: column;
+}
+
 .interest-card-featured {
   grid-column: 1 / -1;
   display: grid;
