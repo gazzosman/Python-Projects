@@ -649,6 +649,30 @@ a {
   object-fit: contain;
 }
 
+.cert-card img.is-missing {
+  display: none;
+}
+
+.cert-placeholder {
+  display: none;
+  width: 180px;
+  height: 180px;
+  place-items: center;
+  border: 2px solid var(--line);
+  border-radius: 50%;
+  color: var(--navy);
+  background:
+    radial-gradient(circle at center, var(--white) 0 58%, transparent 59%);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 22px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.cert-card:has(img.is-missing) .cert-placeholder {
+  display: grid;
+}
+
 .cert-card figcaption {
   display: grid;
   gap: 4px;
@@ -1187,6 +1211,11 @@ footer {
   }
 
   .cert-card img {
+    height: 150px;
+  }
+
+  .cert-placeholder {
+    width: 150px;
     height: 150px;
   }
 

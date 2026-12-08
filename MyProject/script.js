@@ -26,6 +26,16 @@ if (year) {
   year.textContent = new Date().getFullYear();
 }
 
+document.querySelectorAll(".cert-card img").forEach((certificateImage) => {
+  const showFallback = () => certificateImage.classList.add("is-missing");
+
+  if (certificateImage.complete && certificateImage.naturalWidth === 0) {
+    showFallback();
+  } else {
+    certificateImage.addEventListener("error", showFallback, { once: true });
+  }
+});
+
 const photoViewer = document.querySelector(".photo-viewer");
 if (photoViewer) {
   const viewerImage = photoViewer.querySelector(".photo-viewer-image");
