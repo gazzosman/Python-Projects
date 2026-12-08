@@ -829,6 +829,70 @@ footer {
   object-fit: cover;
 }
 
+.garden-photo {
+  display: block;
+  width: 100%;
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+  cursor: zoom-in;
+  background: var(--white);
+}
+
+.garden-photo img {
+  transition: transform 180ms ease;
+}
+
+.garden-photo:hover img,
+.garden-photo:focus-visible img {
+  transform: scale(1.04);
+}
+
+.garden-photo:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: -3px;
+}
+
+.photo-viewer {
+  position: relative;
+  width: min(96vw, 1400px);
+  max-width: none;
+  max-height: 94vh;
+  padding: 48px 20px 16px;
+  border: 0;
+  background: #111;
+  color: #fff;
+}
+
+.photo-viewer::backdrop {
+  background: rgba(0, 0, 0, 0.88);
+}
+
+.photo-viewer-image {
+  display: block;
+  width: 100%;
+  max-height: calc(94vh - 110px);
+  object-fit: contain;
+}
+
+.photo-viewer-caption {
+  margin: 12px 0 0;
+  text-align: center;
+}
+
+.photo-viewer-close {
+  position: absolute;
+  top: 6px;
+  right: 10px;
+  padding: 0 8px;
+  border: 0;
+  background: transparent;
+  color: #fff;
+  cursor: pointer;
+  font-size: 34px;
+  line-height: 1;
+}
+
 .art-garden img:first-child {
   object-position: center 35%;
 }

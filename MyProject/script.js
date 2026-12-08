@@ -25,3 +25,25 @@ const year = document.querySelector("#year");
 if (year) {
   year.textContent = new Date().getFullYear();
 }
+
+const photoViewer = document.querySelector(".photo-viewer");
+if (photoViewer) {
+  const viewerImage = photoViewer.querySelector(".photo-viewer-image");
+  const viewerCaption = photoViewer.querySelector(".photo-viewer-caption");
+  const closeViewer = photoViewer.querySelector(".photo-viewer-close");
+
+  document.querySelectorAll(".garden-photo").forEach((photoButton) => {
+    photoButton.addEventListener("click", () => {
+      const photo = photoButton.querySelector("img");
+      viewerImage.src = photo.src;
+      viewerImage.alt = photo.alt;
+      viewerCaption.textContent = photo.alt;
+      photoViewer.showModal();
+    });
+  });
+
+  closeViewer.addEventListener("click", () => photoViewer.close());
+  photoViewer.addEventListener("click", (event) => {
+    if (event.target === photoViewer) photoViewer.close();
+  });
+}
