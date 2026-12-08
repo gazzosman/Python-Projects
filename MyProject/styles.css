@@ -811,57 +811,33 @@ footer {
 }
 
 .art-garden {
-  background: linear-gradient(160deg, #dce9e3 0%, #edf1e7 100%);
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 4px;
+  background: var(--line);
 }
 
-.garden-pot {
-  position: absolute;
-  bottom: 38px;
-  left: 50%;
-  width: 150px;
-  height: 96px;
-  border-radius: 8px 8px 38px 38px;
-  background: #b98d67;
-  transform: translateX(-50%);
+.art-garden img {
+  display: block;
+  width: 100%;
+  height: 138px;
+  object-fit: cover;
 }
 
-.stem {
-  position: absolute;
-  bottom: 128px;
-  left: 50%;
-  width: 8px;
-  height: 110px;
-  border-radius: 8px;
-  background: #587c63;
-  transform-origin: bottom;
+.art-garden img:first-child {
+  object-position: center 35%;
 }
 
-.stem-one {
-  transform: rotate(-24deg);
+.art-garden img:nth-child(2) {
+  object-position: center 45%;
 }
 
-.stem-two {
-  transform: rotate(24deg);
+.art-garden img:nth-child(3) {
+  object-position: center 55%;
 }
 
-.leaf {
-  position: absolute;
-  width: 68px;
-  height: 34px;
-  border-radius: 100% 0 100% 0;
-  background: #6f9479;
-}
-
-.leaf-one {
-  top: 118px;
-  left: calc(50% - 86px);
-  transform: rotate(18deg);
-}
-
-.leaf-two {
-  top: 92px;
-  left: calc(50% + 18px);
-  transform: rotate(205deg);
+.art-garden img:nth-child(4) {
+  object-position: center 45%;
 }
 
 .art-camera {
