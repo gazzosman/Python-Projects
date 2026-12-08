@@ -621,26 +621,46 @@ a {
   color: #a9beca;
 }
 
-.cert-list {
-  margin: 0;
-  padding: 0;
-  border-top: 1px solid rgba(255, 255, 255, 0.14);
-  list-style: none;
+.cert-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
 }
 
-.cert-list li {
+.cert-card {
   display: flex;
+  min-width: 0;
+  flex-direction: column;
   align-items: center;
-  justify-content: space-between;
-  min-height: 64px;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
-  color: var(--white);
-  font-size: 14px;
-  font-weight: 750;
+  gap: 12px;
+  margin: 0;
+  padding: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 12px;
+  background: var(--white);
+  color: var(--navy-deep);
+  text-align: center;
 }
 
-.cert-list time {
-  color: #a9beca;
+.cert-card img {
+  display: block;
+  width: 100%;
+  height: 180px;
+  object-fit: contain;
+}
+
+.cert-card figcaption {
+  display: grid;
+  gap: 4px;
+}
+
+.cert-card strong {
+  font-size: 14px;
+  line-height: 1.35;
+}
+
+.cert-card time {
+  color: var(--ink-soft);
   font-size: 12px;
 }
 
@@ -1160,6 +1180,14 @@ footer {
   .resume-grid {
     grid-template-columns: 1fr;
     gap: 32px;
+  }
+
+  .cert-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .cert-card img {
+    height: 150px;
   }
 
   .section-heading {
