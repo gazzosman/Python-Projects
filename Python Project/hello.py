@@ -12,8 +12,8 @@ elif temprature > 10:
 print("done!")
 
 number = 55.4
-print(math.floor(number))
-print(math.ceil(number))
+print("floor: " + str(math.floor(number)))
+print("ceil: " + str(math.ceil(number)))
 
 
 # while True:

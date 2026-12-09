@@ -42,7 +42,7 @@ if (photoViewer) {
   const viewerCaption = photoViewer.querySelector(".photo-viewer-caption");
   const closeViewer = photoViewer.querySelector(".photo-viewer-close");
 
-  document.querySelectorAll(".garden-photo").forEach((photoButton) => {
+  document.querySelectorAll(".garden-photo, .photography-photo").forEach((photoButton) => {
     photoButton.addEventListener("click", () => {
       const photo = photoButton.querySelector("img");
       viewerImage.src = photo.src;
