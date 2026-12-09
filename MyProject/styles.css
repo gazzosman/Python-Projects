@@ -969,9 +969,9 @@ footer {
 
 .art-photography {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(4, 1fr);
   gap: 4px;
-  height: 420px;
+  height: 280px;
   background: var(--line);
 }
 
@@ -991,7 +991,7 @@ footer {
   display: block;
   width: 100%;
   height: 100%;
-  object-fit: contain;
+  object-fit: cover;
   transition: transform 180ms ease;
 }
 
