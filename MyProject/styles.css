@@ -816,11 +816,7 @@ a {
 }
 
 .cert-card time {
-<<<<<<< HEAD
   color: var(--white);
-=======
-  color: #b9cbd5;
->>>>>>> 0c749ec2567c1b3daa3534de6a8272645a4dc530
   font-size: 12px;
 }
 
