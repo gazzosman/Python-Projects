@@ -20,4 +20,4 @@ Then open `http://localhost:8000`.
 
 ## Published site
 
-The repository uses GitHub Pages for deployment.
+The site is published at [https://gazzosman.github.io/MyProject/](https://gazzosman.github.io/MyProject/).
